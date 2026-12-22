@@ -69,6 +69,6 @@ lib/
 
 ## Course
 
-Mobile Application Development
+Mobile Application 
 
 Al-Nahrain University — College of Information Engineering
