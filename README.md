@@ -59,21 +59,13 @@ lib/
 
 ## How to Run
 
-1. Install Flutter and configure an Android device.
+1. Install Flutter SDK.
 2. Clone the repository.
-3. Open the project in VS Code.
+3. Open the Flutter project.
 4. Configure Firebase for Android and enable Email/Password Authentication and Cloud Firestore.
-5. Install the required dependencies:
-
-```bash
-flutter pub get
-```
-
-6. Run the application:
-
-```bash
-flutter run
-```
+5. Run `flutter pub get`.
+6. Connect an Android device or start an emulator.
+7. Run `flutter run`.
 
 ## Course
 
