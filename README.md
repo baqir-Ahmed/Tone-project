@@ -21,9 +21,6 @@ Tone is a application that allows users to discover, search, rate, and review so
 - **iTunes Lookup API**: https://itunes.apple.com/lookup
 - **Apple Music RSS API**: https://rss.applemarketingtools.com/api/v2/us/music/most-played/25/songs.json
 
-- **Request Method**: HTTP GET
-- **Response Format**: JSON
-
 ## Database & Security Rules
 
 - **Database**: Cloud Firestore
